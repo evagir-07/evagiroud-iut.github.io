@@ -1,0 +1,238 @@
+
+<!DOCTYPE HTML>
+<html>
+<head>
+    <title>Portfolio - Éva Giroud</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+    <link rel="stylesheet" href="assets/css/main.css" />
+    <noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+
+    <style>
+        /* PRESENTATION DES PROJETS */
+
+        .projet {
+            display: flex;
+            align-items: center;
+            gap: 35px;
+            margin: 40px 0 45px 0;
+            overflow: hidden;
+        }
+
+        .projet img {
+            width: 40%;
+            height: 260px;
+            object-fit: contain;
+            border-radius: 8px;
+        }
+
+        .projet .description {
+            flex: 1;
+        }
+
+        .projet .description p {
+            text-align: justify;
+        }
+
+        .projet h3 {
+            margin-bottom: 15px;
+        }
+
+        .projet .button {
+            margin-top: 5px;
+        }
+
+        .projet .button:hover {
+            transform: translateY(-2px);
+        }
+
+        /* VERSION MOBILE */
+
+        @media screen and (max-width: 736px) {
+            .projet {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 15px;
+            }
+
+            .projet img {
+                width: 100%;
+                height: 230px;
+            }
+        }
+    </style>
+</head>
+
+<body class="is-preload">
+
+    <div id="wrapper">
+
+        <!-- HEADER -->
+        <header id="header">
+            <a href="index.html" class="logo">Me découvrir</a>
+        </header>
+
+        <!-- NAVIGATION -->
+        <nav id="nav">
+            <ul class="links">
+                <li><a href="index.html">À propos de moi</a></li>
+                <li><a href="generic.html">Mon projet professionnel</a></li>
+                <li class="active"><a href="elements.html">Portfolio</a></li>
+            </ul>
+        </nav>
+
+        <!-- MAIN -->
+        <div id="main">
+
+            <section class="post">
+
+                <header class="major">
+                    <h2>MES PROJETS</h2>
+                    <p>
+                        Découvrez quelques réalisations effectuées dans le cadre de ma formation en BUT Techniques de Commercialisation. Ces projets m'ont permis de développer différentes compétences en marketing, communication, gestion de projet et création numérique.
+                    </p>
+                </header>
+
+                <!-- PROJET CANVA -->
+                <div class="projet">
+
+                    <img src="images/canva.jpg" alt="Étiquettes de bière réalisées sur Canva" />
+
+                    <div class="description">
+                        <h3>PROJET CANVA</h3>
+
+                        <p>
+                            Dans le cadre d'un projet, j'ai réalisé sur Canva des étiquettes pour une bière. L'objectif était de concevoir un visuel attractif et adapté au produit, en réfléchissant notamment aux couleurs, à la typographie et à la présentation générale. Ce travail m'a permis de découvrir les possibilités offertes par cet outil de création graphique et de développer ma créativité. J'ai également appris à construire une identité visuelle cohérente et à mettre en valeur un produit grâce à la communication visuelle.
+                        </p>
+                    </div>
+
+                </div>
+
+                <hr />
+
+                <!-- PROJET EXCEL -->
+                <div class="projet">
+
+                    <img src="images/excel.jpg" alt="Travail réalisé sur Excel" />
+
+                    <div class="description">
+                        <h3>PROJET EXCEL</h3>
+
+                        <p>
+                            Dans le cadre de ma SAÉ de pilotage de projet, j'ai réalisé un travail sur Excel, notamment la création d'un compte de résultat. Ce document permet de regrouper et d'organiser les différentes recettes et dépenses afin d'évaluer la situation financière d'un projet. Cette réalisation m'a permis de développer mes compétences sur Excel, d'apprendre à utiliser des formules et à structurer des données chiffrées. J'ai également mieux compris l'importance du suivi budgétaire et de l'analyse financière dans la gestion et la réussite d'un projet.
+                        </p>
+                    </div>
+
+                </div>
+
+                <hr />
+
+                <!-- PROJET HTML / CSS -->
+                <div class="projet">
+
+                    <img src="images/siteweb.jpg" alt="Site internet réalisé en HTML et CSS" />
+
+                    <div class="description">
+                        <h3>PROJET WEB HTML / CSS</h3>
+
+                        <p>
+                            Dans le cadre d'un projet de développement web, j'ai créé un site internet consacré à ma série préférée. J'ai imaginé et réalisé les différentes pages en utilisant les langages HTML et CSS. J'ai travaillé sur la structure du site, la mise en page, le choix des couleurs, l'intégration des images et l'organisation des contenus afin de proposer une navigation agréable et cohérente. Ce projet m'a permis de découvrir les bases du développement web, de développer mon autonomie et ma créativité, tout en acquérant de nouvelles compétences dans le domaine du numérique et de la communication digitale.
+                        </p>
+
+                        <p>
+                            <a href="file:///Users/abcde/Desktop/iut/prison_break_relooking/index.html" target="_blank" class="button">
+                                Découvrir mon site
+                            </a>
+                        </p>
+                    </div>
+
+                </div>
+
+                <hr />
+
+                <!-- PROJET STARBUCKS -->
+                <div class="projet">
+
+                    <img src="images/sae.jpg" alt="Projet marketing Starbucks" />
+
+                    <div class="description">
+                        <h3>SAÉ MARKETING STARBUCKS</h3>
+
+                        <p>
+                            Dans le cadre d'un projet de marketing pour Starbucks, j'ai participé à une étude qualitative visant à identifier un produit innovant répondant aux attentes des consommateurs. Nous avons réalisé des entretiens semi-directifs afin d'analyser leurs motivations, leurs freins et leurs habitudes de consommation, puis organisé un brainstorming pour développer le concept retenu : une fontaine de boissons réutilisables appelée « SmartBucks ». Ce projet m'a permis de développer mes compétences en études marketing, en analyse des besoins des consommateurs, en travail d'équipe et en recherche d'idées innovantes.
+                        </p>
+
+                        <p>
+                            <a href="sae.pdf" target="_blank" class="button">
+                                Découvrir mon projet
+                            </a>
+                        </p>
+                    </div>
+
+                </div>
+
+                <hr />
+
+                <!-- PROJET GIMP -->
+                <div class="projet">
+
+                    <img src="images/gimp.jpg" alt="Création graphique réalisée sur GIMP" />
+
+                    <div class="description">
+                        <h3>PROJET GIMP</h3>
+
+                        <p>
+                            J'ai appris à utiliser le logiciel GIMP, un outil de retouche et de création graphique. Il m'a notamment permis de manipuler des images en superposant différents objets et en les plaçant sur des plans distincts grâce au système de calques. Cette expérience m'a permis de développer mes compétences en retouche d'image et en création visuelle, tout en découvrant de nouvelles possibilités pour travailler sur des supports de communication.
+                        </p>
+                    </div>
+
+                </div>
+
+                <hr />
+
+                <!-- PROJET ALPX -->
+                <div class="projet">
+
+                    <img src="images/alpx.jpg" alt="Site internet de la marque AlpX" />
+
+                    <div class="description">
+                        <h3>PROJET ALPX – CRÉATION D'UN SITE INTERNET</h3>
+
+                        <p>
+                            Dans le cadre d'un projet de création de marque, j'ai participé au développement d'AlpX, une marque spécialisée dans les équipements et accessoires de sports outdoor. J'ai contribué à la création de son site internet en travaillant sur son identité visuelle, l'organisation des différentes rubriques, la présentation des produits et la mise en page. L'objectif était de proposer un site moderne et attractif, en cohérence avec l'univers de la montagne et les valeurs de la marque. Ce projet m'a permis de développer mes compétences en communication digitale, en création de contenu et en valorisation d'une marque sur le web.
+                        </p>
+
+                        <p>
+                            <a href="https://alpx-grenoble.netlify.app" target="_blank" class="button">
+                                Découvrir le site AlpX
+                            </a>
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+        <!-- COPYRIGHT -->
+        <div id="copyright">
+            <ul>
+                <li>&copy; Éva Giroud</li>
+                <li>Design: <a href="https://html5up.net">HTML5 UP</a></li>
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- SCRIPTS -->
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/jquery.scrollex.min.js"></script>
+    <script src="assets/js/jquery.scrolly.min.js"></script>
+    <script src="assets/js/browser.min.js"></script>
+    <script src="assets/js/breakpoints.min.js"></script>
+    <script src="assets/js/util.js"></script>
+    <script src="assets/js/main.js"></script>
+
+</body>
+</html>
